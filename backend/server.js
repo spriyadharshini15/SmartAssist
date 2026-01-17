@@ -27,7 +27,7 @@ app.post("/add-employee", (req, res) => {
       testingTools: false
     };
   } else {
-    // Default role (HR / Others)
+    
     tasks = {
       laptop: false,
       email: false,

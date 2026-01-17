@@ -67,8 +67,6 @@ html += `
 }
 
 
-
-
 function updateTask(empId, taskName) {
   fetch(`${API}/update-task`, {
     method: "POST",
@@ -81,7 +79,7 @@ function updateTask(empId, taskName) {
   .then(res => res.json())
   .then(data => {
     alert(data.message);
-    location.reload(); // refresh dashboard
+    location.reload(); 
   });
 }
 
